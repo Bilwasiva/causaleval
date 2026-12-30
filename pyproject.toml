@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causaleval"
+version = "1.0.0"
+description = "Zero-dependency experimentation, CUPED/CUPAC variance reduction, always-valid mSPRT sequential testing, Sample Ratio Mismatch (SRM), and Doubly Robust Off-Policy Evaluation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Bilwasiva Basu Mallick", email = "basumallick.2@osu.edu"}
+]
+keywords = ["ab-testing", "cuped", "cupac", "sequential-testing", "msprt", "off-policy-evaluation", "doubly-robust", "causal-inference", "srm"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://bilwasiva.github.io/projects/#spec=causaleval-oss"
+Repository = "https://github.com/Bilwasiva/causaleval"
+Issues = "https://github.com/Bilwasiva/causaleval/issues"
+
+[project.scripts]
+causaleval = "causaleval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
